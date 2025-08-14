@@ -1,0 +1,152 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVG Graphical Art – 7 Combinations (200×300 each)</title>
+  <style>
+    :root {
+      --card-bg: #f7f7fb;
+      --ink: #222;
+      --muted: #666;
+      --border: #e6e6ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--ink); background: #fff; line-height: 1.5; padding: 24px;
+    }
+    header { margin-bottom: 20px; }
+    h1 { font-size: 20px; margin: 0 0 8px; }
+    p { margin: 0 0 8px; color: var(--muted); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 12px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .title { font-size: 14px; font-weight: 600; margin: 8px 4px 4px; }
+    .dim { font-size: 12px; color: var(--muted); margin: 0 4px 8px; }
+    svg { display: block; width: 200px; height: 300px; background: white; border-radius: 10px; border: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SVG Graphical Art – 7 Combinations</h1>
+    <p>Each panel below is an independent <strong>200×300</strong> SVG using the specified element combinations.</p>
+  </header>
+
+  <section class="grid">
+    <!-- 1) Line and Circle -->
+    <article class="card">
+      <div class="title">1) Line + Circle</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="grad1" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0%" stop-color="#6ee7b7" />
+            <stop offset="100%" stop-color="#3b82f6" />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="200" height="300" fill="#f9fafb" />
+        <line x1="20" y1="260" x2="180" y2="40" stroke="url(#grad1)" stroke-width="6" stroke-linecap="round" />
+        <circle cx="150" cy="70" r="36" fill="none" stroke="#111827" stroke-width="4" />
+        <circle cx="50" cy="230" r="20" fill="#60a5fa" opacity="0.6" />
+      </svg>
+    </article>
+
+    <!-- 2) Circle and Rectangle -->
+    <article class="card">
+      <div class="title">2) Circle + Rectangle</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="200" height="300" fill="#fff7ed" />
+        <rect x="30" y="60" width="140" height="180" rx="16" ry="16" fill="#fdba74" stroke="#9a3412" stroke-width="3" />
+        <circle cx="100" cy="150" r="48" fill="#fff" stroke="#9a3412" stroke-width="3" />
+        <circle cx="100" cy="150" r="20" fill="#fb923c" />
+      </svg>
+    </article>
+
+    <!-- 3) Polyline and Circle -->
+    <article class="card">
+      <div class="title">3) Polyline + Circle</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="200" height="300" fill="#f0f9ff" />
+        <polyline points="10,260 40,200 80,240 120,160 160,210 190,140" fill="none" stroke="#0369a1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="120" cy="160" r="10" fill="#0284c7" />
+        <circle cx="40" cy="200" r="8" fill="#7dd3fc" />
+      </svg>
+    </article>
+
+    <!-- 4) Polygon and Ellipse -->
+    <article class="card">
+      <div class="title">4) Polygon + Ellipse</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="200" height="300" fill="#f8fafc" />
+        <ellipse cx="100" cy="220" rx="70" ry="20" fill="#e2e8f0" />
+        <polygon points="100,40 130,110 200,120 145,165 160,240 100,195 40,240 55,165 0,120 70,110" fill="#a78bfa" stroke="#6d28d9" stroke-width="3" />
+      </svg>
+    </article>
+
+    <!-- 5) Circle, Line and Rectangle -->
+    <article class="card">
+      <div class="title">5) Circle + Line + Rectangle</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="200" height="300" fill="#f1f5f9" />
+        <rect x="25" y="40" width="150" height="220" fill="#e2e8f0" stroke="#0f172a" stroke-width="2" />
+        <line x1="25" y1="100" x2="175" y2="100" stroke="#0f172a" stroke-width="4" />
+        <circle cx="60" cy="75" r="12" fill="#38bdf8" />
+        <circle cx="100" cy="75" r="12" fill="#34d399" />
+        <circle cx="140" cy="75" r="12" fill="#fbbf24" />
+      </svg>
+    </article>
+
+    <!-- 6) Polyline and Polygon -->
+    <article class="card">
+      <div class="title">6) Polyline + Polygon</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="200" height="300" fill="#fff1f2" />
+        <polygon points="40,240 160,240 140,180 60,180" fill="#fda4af" stroke="#be123c" stroke-width="3" />
+        <polyline points="20,80 60,60 100,90 140,50 180,70" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </article>
+
+    <!-- 7) Circle, Rectangle, Polyline, Polygon and Ellipse -->
+    <article class="card">
+      <div class="title">7) Circle + Rectangle + Polyline + Polygon + Ellipse</div>
+      <div class="dim">200 × 300</div>
+      <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <!-- Background -->
+        <rect x="0" y="0" width="200" height="300" fill="#f5f3ff" />
+
+        <!-- Rectangle (sky panel) -->
+        <rect x="15" y="20" width="170" height="120" rx="10" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2" />
+
+        <!-- Ellipse (sun glow) -->
+        <ellipse cx="55" cy="60" rx="26" ry="20" fill="#fde68a" opacity="0.8" />
+
+        <!-- Circle (sun core) -->
+        <circle cx="55" cy="60" r="12" fill="#f59e0b" />
+
+        <!-- Polygon (mountains) -->
+        <polygon points="15,140 70,90 125,150 170,105 185,140" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2" />
+
+        <!-- Polyline (path) -->
+        <polyline points="25,210 60,200 90,215 120,205 150,220 180,210" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Foreground rectangle (ground) -->
+        <rect x="0" y="230" width="200" height="70" fill="#ede9fe" />
+
+        <!-- Bonus accents -->
+        <circle cx="160" cy="60" r="6" fill="#7c3aed" opacity="0.8" />
+        <ellipse cx="100" cy="260" rx="60" ry="10" fill="#dcd3ff" />
+      </svg>
+    </article>
+  </section>
+</body>
+</html>
